@@ -1,0 +1,33 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs and OS/editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test and build caches
+coverage/
+*.tsbuildinfo
+
+# Python artifacts (only relevant if AI-01 is ever added; AI-01 is currently out of repo)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
